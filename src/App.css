@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+.Container {
+  background-image: url(https://wallpapers.com/images/hd/grey-background-u7b32w7tyevwotod.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: 0.3s ease;
+}
+
+.Container a {
+  box-shadow: 8px 5px 5px rgb(190, 60, 60);
+}
+
+.Container a:hover {
+  animation: shake 0.3s ease-in-out;
+}
+
+@keyframes shake {
+  0% {
+    transform: translateX(0);
+  }
+
+  25% {
+    transform: translateX(-4px);
+  }
+
+  50% {
+    transform: translateX(4px);
+  }
+
+  75% {
+    transform: translateX(-4px);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
